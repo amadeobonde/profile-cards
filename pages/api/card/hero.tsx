@@ -42,9 +42,12 @@ export default function handler(_req: NextRequest) {
         </div>
 
         {/* Tagline */}
-        <div style={{ display: 'flex', marginBottom: 'auto' }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 8, marginBottom: 'auto' }}>
           <span style={{ color: '#8b949e', fontSize: 21 }}>
             hardware × software · NVMe inference · iOS + AI · automation
+          </span>
+          <span style={{ color: '#8b949e', fontSize: 21 }}>
+            accelerating development cycles using <span style={{ color: '#58a6ff' }}>Cursor</span>, <span style={{ color: '#58a6ff' }}>Claude 3.5 Sonnet</span>, and <span style={{ color: '#58a6ff' }}>Copilot</span>
           </span>
         </div>
 
