@@ -44,7 +44,7 @@ export default function handler(_req: NextRequest) {
         {/* Tagline */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 8, marginBottom: 'auto' }}>
           <span style={{ color: '#8b949e', fontSize: 21 }}>
-            hardware × software · NVMe inference · iOS + AI · automation
+            AI-First Full-Stack · Agentic Workflows · Economics × Engineering
           </span>
           <span style={{ color: '#8b949e', fontSize: 21 }}>
             accelerating development cycles using <span style={{ color: '#58a6ff' }}>Cursor</span>, <span style={{ color: '#58a6ff' }}>Claude 3.5 Sonnet</span>, and <span style={{ color: '#58a6ff' }}>Copilot</span>
@@ -57,16 +57,16 @@ export default function handler(_req: NextRequest) {
         {/* Stats row */}
         <div style={{ display: 'flex', gap: 64 }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-            <span style={{ color: '#58a6ff', fontSize: 34, fontWeight: 'bold' }}>1,358</span>
-            <span style={{ color: '#8b949e', fontSize: 13 }}>cycles · beat Claude Opus 4.5</span>
+            <span style={{ color: '#58a6ff', fontSize: 34, fontWeight: 'bold' }}>Full-Stack</span>
+            <span style={{ color: '#8b949e', fontSize: 13 }}>React · TypeScript · SQL</span>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-            <span style={{ color: '#58a6ff', fontSize: 34, fontWeight: 'bold' }}>~60%</span>
-            <span style={{ color: '#8b949e', fontSize: 13 }}>NVMe I/O reduction · sparse FFN</span>
+            <span style={{ color: '#58a6ff', fontSize: 34, fontWeight: 'bold' }}>AI-First</span>
+            <span style={{ color: '#8b949e', fontSize: 13 }}>Cursor · Claude · Copilot</span>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
             <span style={{ color: '#58a6ff', fontSize: 34, fontWeight: 'bold' }}>5</span>
-            <span style={{ color: '#8b949e', fontSize: 13 }}>production projects shipped</span>
+            <span style={{ color: '#8b949e', fontSize: 13 }}>AI-powered apps shipped</span>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
             <span style={{ color: '#58a6ff', fontSize: 34, fontWeight: 'bold' }}>Bergen Co, NJ</span>
